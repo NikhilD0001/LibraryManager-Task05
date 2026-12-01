@@ -1,0 +1,8 @@
+library_manager
+library_manager.exe
+library_tests
+library_tests.exe
+library_manager_clang
+library_tests_clang
+library_data.txt
+test_library_data.txt
